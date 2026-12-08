@@ -5,6 +5,8 @@ namespace App\Actions\Fortify;
 use App\Actions\Teams\CreateTeam;
 use App\Concerns\PasswordValidationRules;
 use App\Concerns\ProfileValidationRules;
+use App\Enums\SystemRole;
+use App\Models\AuditLog;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
@@ -39,6 +41,15 @@ class CreateNewUser implements CreatesNewUsers
             ]);
 
             $this->createTeam->handle($user, $user->name."'s Team", isPersonal: true);
+            $user->assignRole(SystemRole::RegularUser);
+
+            AuditLog::record(
+                action: 'user_registered',
+                module: 'Authentication',
+                description: "New regular user account registered: {$user->email}",
+                user: $user,
+                subject: $user,
+            );
 
             return $user;
         });

@@ -1,36 +1,66 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="dark">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
     <head>
         @include('partials.head')
     </head>
-    <body class="min-h-screen bg-white dark:bg-zinc-800">
+    <body class="min-h-screen bg-zinc-50 dark:bg-zinc-950">
         <flux:sidebar sticky collapsible="mobile" class="border-e border-zinc-200 bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900">
             <flux:sidebar.header>
                 <x-app-logo :sidebar="true" href="{{ route('dashboard') }}" wire:navigate />
                 <flux:sidebar.collapse class="lg:hidden" />
             </flux:sidebar.header>
 
-            <livewire:team-switcher />
-
             <flux:sidebar.nav>
-                <flux:sidebar.group :heading="__('Platform')" class="grid">
+                <flux:sidebar.group :heading="__('EthicsGuard')" class="grid">
                     <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
+
+                    @if (auth()->user()->hasPermission('consents.manage_own'))
+                        <flux:sidebar.item icon="shield-check" :href="route('ethicsguard.consents')" :current="request()->routeIs('ethicsguard.consents')" wire:navigate>
+                            {{ __('Privacy & Consent') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('data_governance.view'))
+                        <flux:sidebar.item icon="circle-stack" :href="route('ethicsguard.data-governance')" :current="request()->routeIs('ethicsguard.data-governance')" wire:navigate>
+                            {{ __('Data Governance') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('ai_fairness.view'))
+                        <flux:sidebar.item icon="scale" :href="route('ethicsguard.ai-fairness')" :current="request()->routeIs('ethicsguard.ai-fairness')" wire:navigate>
+                            {{ __('AI Fairness') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('ip.view'))
+                        <flux:sidebar.item icon="document-text" :href="route('ethicsguard.ip')" :current="request()->routeIs('ethicsguard.ip')" wire:navigate>
+                            {{ __('IP Management') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('incidents.submit'))
+                        <flux:sidebar.item icon="exclamation-triangle" :href="route('ethicsguard.incidents')" :current="request()->routeIs('ethicsguard.incidents')" wire:navigate>
+                            {{ __('Privacy Incidents') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('reports.view'))
+                        <flux:sidebar.item icon="chart-bar" :href="route('ethicsguard.reports')" :current="request()->routeIs('ethicsguard.reports')" wire:navigate>
+                            {{ __('Reports & Logs') }}
+                        </flux:sidebar.item>
+                    @endif
+
+                    @if (auth()->user()->hasPermission('users.manage'))
+                        <flux:sidebar.item icon="users" :href="route('ethicsguard.users')" :current="request()->routeIs('ethicsguard.users')" wire:navigate>
+                            {{ __('User & Access') }}
+                        </flux:sidebar.item>
+                    @endif
                 </flux:sidebar.group>
             </flux:sidebar.nav>
 
             <flux:spacer />
-
-            <flux:sidebar.nav>
-                <flux:sidebar.item icon="folder-git-2" href="https://github.com/laravel/livewire-starter-kit" target="_blank">
-                    {{ __('Repository') }}
-                </flux:sidebar.item>
-
-                <flux:sidebar.item icon="book-open-text" href="https://laravel.com/docs/starter-kits#livewire" target="_blank">
-                    {{ __('Documentation') }}
-                </flux:sidebar.item>
-            </flux:sidebar.nav>
 
             <x-desktop-user-menu class="hidden lg:block" :name="auth()->user()->name" />
         </flux:sidebar>

@@ -36,8 +36,8 @@
     "semantic_hash": ""
   },
   "app/Actions/Fortify/CreateNewUser.php": {
-    "mtime": 1796723268.4421487,
-    "seen": 1796743212.7686238,
+    "mtime": 1796743596.6254303,
+    "seen": 1796803636.3568027,
     "ast_hash": "ba06da866b0f6581b5410fc2cda9de4f",
     "semantic_hash": ""
   },
@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "app/Concerns/HasSystemRoles.php": {
-    "mtime": 1796723255.9579935,
-    "seen": 1796743212.7686377,
+    "mtime": 1796743596.6264255,
+    "seen": 1796803636.3568208,
     "ast_hash": "ef76842117e2e2cebaa975d97fa25082",
     "semantic_hash": ""
   },
@@ -96,14 +96,14 @@
     "semantic_hash": ""
   },
   "app/Enums/SystemPermission.php": {
-    "mtime": 1796723217.3209355,
-    "seen": 1796743212.7686598,
+    "mtime": 1796743596.627435,
+    "seen": 1796803636.3568437,
     "ast_hash": "ca917a63082dbc0678fa462aadc85af3",
     "semantic_hash": ""
   },
   "app/Enums/SystemRole.php": {
-    "mtime": 1796723216.0847027,
-    "seen": 1796743212.7686625,
+    "mtime": 1796743596.6284354,
+    "seen": 1796803636.3568475,
     "ast_hash": "8fb2d14a80db8314ede90b73ae1ca067",
     "semantic_hash": ""
   },
@@ -126,14 +126,14 @@
     "semantic_hash": ""
   },
   "app/Http/Middleware/EnsureHasPermission.php": {
-    "mtime": 1796735127.301752,
-    "seen": 1796743212.7686763,
+    "mtime": 1796743596.6303835,
+    "seen": 1796803636.356865,
     "ast_hash": "11b0fe90393dd15ea1b6d044bc7a2636",
     "semantic_hash": ""
   },
   "app/Http/Middleware/EnsureHasRole.php": {
-    "mtime": 1796724701.1038694,
-    "seen": 1796743212.768682,
+    "mtime": 1796743596.632387,
+    "seen": 1796803636.3568685,
     "ast_hash": "860047fc0faa66422b7db024dfb86164",
     "semantic_hash": ""
   },
@@ -192,44 +192,44 @@
     "semantic_hash": ""
   },
   "app/Models/AccessLog.php": {
-    "mtime": 1796724636.0691695,
-    "seen": 1796743212.7687159,
+    "mtime": 1796743596.6333854,
+    "seen": 1796803636.356909,
     "ast_hash": "3c10b3db6156975319aefaad39575109",
     "semantic_hash": ""
   },
   "app/Models/AiDecisionRecord.php": {
-    "mtime": 1796724272.4105735,
-    "seen": 1796743212.7687192,
+    "mtime": 1796743596.6345596,
+    "seen": 1796803636.356913,
     "ast_hash": "8a678232e41f85bd55a88afe4eb8955b",
     "semantic_hash": ""
   },
   "app/Models/AuditLog.php": {
-    "mtime": 1796723827.3632295,
-    "seen": 1796743212.7687228,
+    "mtime": 1796743596.6365433,
+    "seen": 1796803636.3569162,
     "ast_hash": "04db72b106ae4721f0e6155ae652e6f1",
     "semantic_hash": ""
   },
   "app/Models/ConsentRecord.php": {
-    "mtime": 1796723231.4432683,
-    "seen": 1796743212.768726,
+    "mtime": 1796743596.6379502,
+    "seen": 1796803636.3569188,
     "ast_hash": "04fa3bd6b2fdd935017bb696898d7304",
     "semantic_hash": ""
   },
   "app/Models/DataRecord.php": {
-    "mtime": 1796723231.8774395,
-    "seen": 1796743212.7687294,
+    "mtime": 1796743596.6394846,
+    "seen": 1796803636.3569229,
     "ast_hash": "5770597d51317ac1caaadafeef93ad75",
     "semantic_hash": ""
   },
   "app/Models/FairnessReview.php": {
-    "mtime": 1796724272.8330505,
-    "seen": 1796743212.768733,
+    "mtime": 1796743596.640497,
+    "seen": 1796803636.3569264,
     "ast_hash": "499716d79a4d32b68f08363f9fab3b49",
     "semantic_hash": ""
   },
   "app/Models/IntellectualProperty.php": {
-    "mtime": 1796724273.1531684,
-    "seen": 1796743212.7687366,
+    "mtime": 1796743596.6429472,
+    "seen": 1796803636.3569303,
     "ast_hash": "72f0ffec342bda7847827d3c1a59f7d7",
     "semantic_hash": ""
   },
@@ -240,20 +240,20 @@
     "semantic_hash": ""
   },
   "app/Models/Permission.php": {
-    "mtime": 1796723230.5157928,
-    "seen": 1796743212.7687433,
+    "mtime": 1796743596.6439488,
+    "seen": 1796803636.3569372,
     "ast_hash": "3051622c96f3437a4afd235c7614d3fc",
     "semantic_hash": ""
   },
   "app/Models/PrivacyIncident.php": {
-    "mtime": 1796723232.3260765,
-    "seen": 1796743212.7687466,
+    "mtime": 1796743596.6454525,
+    "seen": 1796803636.3569407,
     "ast_hash": "f2e8a9796650b6716206ee946e9c75ea",
     "semantic_hash": ""
   },
   "app/Models/Role.php": {
-    "mtime": 1796723230.0509713,
-    "seen": 1796743212.7687497,
+    "mtime": 1796743596.6464615,
+    "seen": 1796803636.3569446,
     "ast_hash": "d3174150d4e43f818f4a88c9eca50a2e",
     "semantic_hash": ""
   },
@@ -270,14 +270,14 @@
     "semantic_hash": ""
   },
   "app/Models/User.php": {
-    "mtime": 1796723259.0384264,
-    "seen": 1796743212.7687624,
+    "mtime": 1796743596.6474636,
+    "seen": 1796803636.356957,
     "ast_hash": "14c5846a023ec388729088d160d017ea",
     "semantic_hash": ""
   },
   "app/Notifications/AdminSecurityActivity.php": {
-    "mtime": 1796732329.7992897,
-    "seen": 1796743212.7687652,
+    "mtime": 1796743596.6496098,
+    "seen": 1796803636.356961,
     "ast_hash": "f821730fd5abdb4c39b13c1e739fdad8",
     "semantic_hash": ""
   },
@@ -294,9 +294,9 @@
     "semantic_hash": ""
   },
   "app/Providers/AppServiceProvider.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.7687747,
-    "ast_hash": "183c0dbbb438655ed74bc8bb2657dcd9",
+    "mtime": 1796803714.519884,
+    "seen": 1796804369.2045658,
+    "ast_hash": "2a71154696dbcf7f369a757d5ce84f44",
     "semantic_hash": ""
   },
   "app/Providers/FortifyServiceProvider.php": {
@@ -324,8 +324,8 @@
     "semantic_hash": ""
   },
   "bootstrap/app.php": {
-    "mtime": 1796723261.458016,
-    "seen": 1796743212.7687902,
+    "mtime": 1796743596.6546466,
+    "seen": 1796803636.3569915,
     "ast_hash": "c17a916483e0ef09c37cef0915f2f85d",
     "semantic_hash": ""
   },
@@ -468,62 +468,62 @@
     "semantic_hash": ""
   },
   "database/migrations/2026_02_01_000001_create_rbac_tables.php": {
-    "mtime": 1796723218.6516807,
-    "seen": 1796743212.768878,
+    "mtime": 1796743596.6569088,
+    "seen": 1796803636.3570645,
     "ast_hash": "67d3aed76325f27308b32f670b6da19e",
     "semantic_hash": ""
   },
   "database/migrations/2026_02_01_000002_create_ethicsguard_core_tables.php": {
-    "mtime": 1796723219.0084891,
-    "seen": 1796743212.7688813,
+    "mtime": 1796743596.6639414,
+    "seen": 1796803636.357067,
     "ast_hash": "1441dd2f6d6b672365a805eb512f46c1",
     "semantic_hash": ""
   },
   "database/migrations/2026_02_01_000003_create_ethics_modules_tables.php": {
-    "mtime": 1796724272.0753164,
-    "seen": 1796743212.7688856,
+    "mtime": 1796743596.665449,
+    "seen": 1796803636.357069,
     "ast_hash": "187f6660999883e9303ee64d6f39c126",
     "semantic_hash": ""
   },
   "database/migrations/2026_02_01_000004_create_access_logs_table.php": {
-    "mtime": 1796724635.6843731,
-    "seen": 1796743212.7688897,
+    "mtime": 1796743596.667214,
+    "seen": 1796803636.3570712,
     "ast_hash": "82b56231ef4fa73ca68bfef66b8e40e7",
     "semantic_hash": ""
   },
   "database/migrations/2026_12_08_000001_create_notifications_table.php": {
-    "mtime": 1796732330.8510823,
-    "seen": 1796743212.7688942,
+    "mtime": 1796743596.6678872,
+    "seen": 1796803636.3570733,
     "ast_hash": "bcffa666bf51f538e5dbcd9f6c165ff5",
     "semantic_hash": ""
   },
   "database/seeders/DatabaseSeeder.php": {
-    "mtime": 1796724636.8113174,
-    "seen": 1796743212.7688978,
+    "mtime": 1796743596.6699257,
+    "seen": 1796803636.3570757,
     "ast_hash": "e5d6a78a340fc43dff2ee15700ed769a",
     "semantic_hash": ""
   },
   "database/seeders/DemoDataSeeder.php": {
-    "mtime": 1796726295.2721224,
-    "seen": 1796743212.7689016,
+    "mtime": 1796743596.671939,
+    "seen": 1796803636.357078,
     "ast_hash": "3067ea4c9be9c5affc7d1111a1a61824",
     "semantic_hash": ""
   },
   "database/seeders/EthicsModulesSeeder.php": {
-    "mtime": 1796724283.3723943,
-    "seen": 1796743212.7689056,
+    "mtime": 1796743596.6776373,
+    "seen": 1796803636.35708,
     "ast_hash": "d31e4d0b60ece43e91ffd53002081bff",
     "semantic_hash": ""
   },
   "database/seeders/RolesAndPermissionsSeeder.php": {
-    "mtime": 1796723828.766402,
-    "seen": 1796743212.7689116,
+    "mtime": 1796743596.6792932,
+    "seen": 1796803636.3570828,
     "ast_hash": "fb7beef7e179395e63af6d959961e4cb",
     "semantic_hash": ""
   },
   "database/seeders/SecurityModulesSeeder.php": {
-    "mtime": 1796724636.4272451,
-    "seen": 1796743212.7689154,
+    "mtime": 1796743596.6808412,
+    "seen": 1796803636.3570852,
     "ast_hash": "5729d386b7e3b5d7480eebff93a20822",
     "semantic_hash": ""
   },
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "resources/views/components/desktop-user-menu.blade.php": {
-    "mtime": 1796726009.4106414,
-    "seen": 1796743212.7689526,
-    "ast_hash": "67f2b77ed86abf98f19c9c58c169c704",
+    "mtime": 1796803196.3306437,
+    "seen": 1796803636.3571098,
+    "ast_hash": "5245fadb6bf0e59b576cdedf414c0772",
     "semantic_hash": ""
   },
   "resources/views/components/passkey-registration.blade.php": {
@@ -618,9 +618,9 @@
     "semantic_hash": ""
   },
   "resources/views/components/\u26a1ethics-guard-dashboard.blade.php": {
-    "mtime": 1796735707.1137412,
-    "seen": 1796743212.7689772,
-    "ast_hash": "e3e7a2d7ef16297601cf726918328fb4",
+    "mtime": 1796743597.062362,
+    "seen": 1796803636.357127,
+    "ast_hash": "6038b2c976511fc28e4144ce7dbe5b84",
     "semantic_hash": ""
   },
   "resources/views/components/\u26a1team-switcher.blade.php": {
@@ -630,8 +630,8 @@
     "semantic_hash": ""
   },
   "resources/views/dashboard.blade.php": {
-    "mtime": 1796723455.7734883,
-    "seen": 1796743212.7689855,
+    "mtime": 1796743597.063357,
+    "seen": 1796803636.3571322,
     "ast_hash": "232d07367445de80d056ccf5734a0c22",
     "semantic_hash": ""
   },
@@ -672,15 +672,15 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/app/header.blade.php": {
-    "mtime": 1796727459.2740407,
-    "seen": 1796743212.7690125,
+    "mtime": 1796743597.0643587,
+    "seen": 1796803636.3571498,
     "ast_hash": "33ed16cb9cb356b5e2246e1321d8deeb",
     "semantic_hash": ""
   },
   "resources/views/layouts/app/sidebar.blade.php": {
-    "mtime": 1796727458.0067596,
-    "seen": 1796743212.7690163,
-    "ast_hash": "5e37f9fd5ed9dfae1707773293c00770",
+    "mtime": 1796803196.3991914,
+    "seen": 1796803636.357152,
+    "ast_hash": "fd94bd25bfeb5b9cdce725e9a619ed3f",
     "semantic_hash": ""
   },
   "resources/views/layouts/auth.blade.php": {
@@ -690,21 +690,21 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/auth/card.blade.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.7690234,
-    "ast_hash": "49a6f115b62ccdd657bd99c6708fd109",
+    "mtime": 1796803196.6399138,
+    "seen": 1796803636.3571568,
+    "ast_hash": "9e4011d54c6a5c93d373a4fd7ac9b914",
     "semantic_hash": ""
   },
   "resources/views/layouts/auth/simple.blade.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.769027,
-    "ast_hash": "d92a2287cf92499f1cdb1913b76d3258",
+    "mtime": 1796803196.4785082,
+    "seen": 1796803636.3571594,
+    "ast_hash": "b79cad9b18d5a7ba3694e0888c542c61",
     "semantic_hash": ""
   },
   "resources/views/layouts/auth/split.blade.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.7690308,
-    "ast_hash": "9e78ec682c7fc5355f6434726dd2c480",
+    "mtime": 1796803196.7705452,
+    "seen": 1796803636.3571615,
+    "ast_hash": "a03842c05c8fe585c0fd12488b4c4e24",
     "semantic_hash": ""
   },
   "resources/views/pages/auth/confirm-password.blade.php": {
@@ -726,9 +726,9 @@
     "semantic_hash": ""
   },
   "resources/views/pages/auth/register.blade.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.769046,
-    "ast_hash": "55ac53bbdda42d907c2720057d193f5e",
+    "mtime": 1796803773.3028066,
+    "seen": 1796804369.2048957,
+    "ast_hash": "bcf89b7f9df8d5a18884ac46664d06bf",
     "semantic_hash": ""
   },
   "resources/views/pages/auth/reset-password.blade.php": {
@@ -750,44 +750,44 @@
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1ai-fairness.blade.php": {
-    "mtime": 1796727645.6374638,
-    "seen": 1796743212.7690609,
+    "mtime": 1796743597.0673661,
+    "seen": 1796803636.3571825,
     "ast_hash": "fabf7b5624edcf144c1c129f87f42306",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1consents.blade.php": {
-    "mtime": 1796727527.6173708,
-    "seen": 1796743212.7690647,
+    "mtime": 1796743597.0683687,
+    "seen": 1796803636.3571854,
     "ast_hash": "130cd64a8af408f259d81a66a52ad6c4",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1data-governance.blade.php": {
-    "mtime": 1796727862.606941,
-    "seen": 1796743212.7690685,
+    "mtime": 1796743597.071365,
+    "seen": 1796803636.3571877,
     "ast_hash": "2f52abd1f6cab11a55273dc98ac8a52a",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1incidents.blade.php": {
-    "mtime": 1796727701.6966052,
-    "seen": 1796743212.769073,
+    "mtime": 1796743597.0723662,
+    "seen": 1796803636.3571908,
     "ast_hash": "55f1a75105ac97071ffc0d5bc55b8fbd",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1intellectual-property.blade.php": {
-    "mtime": 1796727646.1263893,
-    "seen": 1796743212.7690775,
+    "mtime": 1796743597.0743678,
+    "seen": 1796803636.3571935,
     "ast_hash": "a8f4f63b4eb0e3b3162bce2aa6ce857f",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1reports.blade.php": {
-    "mtime": 1796727702.2876866,
-    "seen": 1796743212.7690816,
+    "mtime": 1796743597.0916646,
+    "seen": 1796803636.357196,
     "ast_hash": "22839600017be1f880b374d3cf572b2c",
     "semantic_hash": ""
   },
   "resources/views/pages/ethicsguard/\u26a1users.blade.php": {
-    "mtime": 1796727586.6045384,
-    "seen": 1796743212.7690854,
+    "mtime": 1796743597.0926628,
+    "seen": 1796803636.3571992,
     "ast_hash": "87282b3683533d9a217204164d8b755c",
     "semantic_hash": ""
   },
@@ -912,8 +912,8 @@
     "semantic_hash": ""
   },
   "routes/web.php": {
-    "mtime": 1796724767.4421966,
-    "seen": 1796743212.7691612,
+    "mtime": 1796743597.0936613,
+    "seen": 1796803636.3572605,
     "ast_hash": "4849ab32b2af3e48c2b30d31216e016a",
     "semantic_hash": ""
   },
@@ -936,15 +936,15 @@
     "semantic_hash": ""
   },
   "tests/Feature/Auth/PasswordResetTest.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.7691755,
-    "ast_hash": "72846000a4f288b924a595ed7e55200a",
+    "mtime": 1796804041.1636753,
+    "seen": 1796804369.2050881,
+    "ast_hash": "74ece728a3507aba1c7bf074c10a51d3",
     "semantic_hash": ""
   },
   "tests/Feature/Auth/RegistrationTest.php": {
-    "mtime": 1796155456.0,
-    "seen": 1796743212.7691786,
-    "ast_hash": "24c7c675b2ef96aacccdcb046c71c73f",
+    "mtime": 1796803889.1727486,
+    "seen": 1796804369.2050927,
+    "ast_hash": "ade635f7e18e3a050162c4034c5a7e95",
     "semantic_hash": ""
   },
   "tests/Feature/Auth/TwoFactorChallengeTest.php": {
@@ -954,8 +954,8 @@
     "semantic_hash": ""
   },
   "tests/Feature/CorePrivacyModulesTest.php": {
-    "mtime": 1796724152.2429678,
-    "seen": 1796743212.7691858,
+    "mtime": 1796743597.0961845,
+    "seen": 1796803636.3572772,
     "ast_hash": "656e232986f6ed05a891b82fae9ed1c3",
     "semantic_hash": ""
   },
@@ -966,14 +966,14 @@
     "semantic_hash": ""
   },
   "tests/Feature/EthicsGuardFoundationTest.php": {
-    "mtime": 1796723487.329553,
-    "seen": 1796743212.7691932,
-    "ast_hash": "e1a7de9e70b06692696e40012ff561c8",
+    "mtime": 1796804041.2389367,
+    "seen": 1796804369.2051046,
+    "ast_hash": "dd60f2b8c2fdb86593e88fbb3a5aabd7",
     "semantic_hash": ""
   },
   "tests/Feature/EthicsModulesTest.php": {
-    "mtime": 1796724348.357469,
-    "seen": 1796743212.7691965,
+    "mtime": 1796743597.0981877,
+    "seen": 1796803636.3572838,
     "ast_hash": "cf518a8940a26a21ef15294b5a25ae63",
     "semantic_hash": ""
   },
@@ -984,8 +984,8 @@
     "semantic_hash": ""
   },
   "tests/Feature/SecurityAndReportingTest.php": {
-    "mtime": 1796724769.3315864,
-    "seen": 1796743212.769204,
+    "mtime": 1796743597.100193,
+    "seen": 1796803636.3572886,
     "ast_hash": "29cc8a1492b59ff27c328c6125de81d0",
     "semantic_hash": ""
   },
@@ -996,9 +996,9 @@
     "semantic_hash": ""
   },
   "tests/Feature/Settings/SecurityTest.php": {
-    "mtime": 1796719394.5246263,
-    "seen": 1796743212.769212,
-    "ast_hash": "591c571dd18ad967e5a75a79dae1451c",
+    "mtime": 1796804041.1884136,
+    "seen": 1796804369.205117,
+    "ast_hash": "e3573c7eccbebd413784b7495c742197",
     "semantic_hash": ""
   },
   "tests/Feature/Teams/PruneExpiredTeamInvitationsTest.php": {
@@ -1185,6 +1185,12 @@
     "mtime": 1796155456.0,
     "seen": 1796743212.769328,
     "ast_hash": "6d65603fc671e2ab354f3ff070494594",
+    "semantic_hash": ""
+  },
+  "resources/views/partials/appearance-menu.blade.php": {
+    "mtime": 1796803182.3650331,
+    "seen": 1796803636.3572457,
+    "ast_hash": "754733ffa06df9d0b5b51b75f574c4db",
     "semantic_hash": ""
   }
 }

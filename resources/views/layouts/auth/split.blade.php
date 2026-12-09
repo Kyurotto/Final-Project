@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="dark">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
     <head>
         @include('partials.head')
     </head>
@@ -34,6 +34,14 @@
 
                         <span class="sr-only">{{ config('app.name', 'Laravel') }}</span>
                     </a>
+                    <div class="flex justify-center lg:justify-start">
+                        <flux:dropdown position="bottom" align="center">
+                            <flux:button icon="sun" variant="ghost" :aria-label="__('Appearance')" />
+                            <flux:menu>
+                                @include('partials.appearance-menu')
+                            </flux:menu>
+                        </flux:dropdown>
+                    </div>
                     {{ $slot }}
                 </div>
             </div>

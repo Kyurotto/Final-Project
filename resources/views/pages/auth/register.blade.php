@@ -46,6 +46,10 @@
                 viewable
             />
 
+            <p class="-mt-4 text-sm text-zinc-500 dark:text-zinc-400">
+                {{ __('Your password must be at least 12 characters and include uppercase and lowercase letters, a number, and a symbol (for example !, @, #, ;, :, or ?). It must not be a password that has appeared in a known data leak.') }}
+            </p>
+
             <!-- Confirm Password -->
             <flux:input
                 name="password_confirmation"

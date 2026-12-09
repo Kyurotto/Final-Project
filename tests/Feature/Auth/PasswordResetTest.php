@@ -67,8 +67,8 @@ class PasswordResetTest extends TestCase
             $response = $this->post(route('password.update'), [
                 'token' => $notification->token,
                 'email' => $user->email,
-                'password' => 'password',
-                'password_confirmation' => 'password',
+                'password' => 'Vb4@zT8!qN2#sK6xM',
+                'password_confirmation' => 'Vb4@zT8!qN2#sK6xM',
             ]);
 
             $response

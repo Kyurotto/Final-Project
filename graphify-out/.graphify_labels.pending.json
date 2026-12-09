@@ -30,7 +30,7 @@
   "28": "MCP Tools: code-review-graph",
   "29": "MCP Tools: code-review-graph",
   "30": "MCP Tools: code-review-graph",
-  "31": "TeamMemberTest",
+  "31": "Livewire\\Livewire",
   "32": "Review Changes",
   "33": "psr-4",
   "34": "laravel",
@@ -115,5 +115,8 @@
   "113": "⚡remove-member-modal.blade.php",
   "114": "head.blade.php",
   "115": "settings-heading.blade.php",
-  "116": "welcome.blade.php"
+  "116": "welcome.blade.php",
+  "117": "SecurityTest.php",
+  "118": "appearance-menu.blade.php",
+  "119": "SecurityAndReportingTest"
 }

@@ -142,13 +142,13 @@ class SecurityTest extends TestCase
 
         $response = Livewire::test('pages::settings.security')
             ->set('current_password', 'password')
-            ->set('password', 'new-password')
-            ->set('password_confirmation', 'new-password')
+            ->set('password', 'Jh7%rW3!dF9&yU5pQ')
+            ->set('password_confirmation', 'Jh7%rW3!dF9&yU5pQ')
             ->call('updatePassword');
 
         $response->assertHasNoErrors();
 
-        $this->assertTrue(Hash::check('new-password', $user->refresh()->password));
+        $this->assertTrue(Hash::check('Jh7%rW3!dF9&yU5pQ', $user->refresh()->password));
     }
 
     public function test_correct_password_must_be_provided_to_update_password(): void
@@ -161,8 +161,8 @@ class SecurityTest extends TestCase
 
         $response = Livewire::test('pages::settings.security')
             ->set('current_password', 'wrong-password')
-            ->set('password', 'new-password')
-            ->set('password_confirmation', 'new-password')
+            ->set('password', 'Jh7%rW3!dF9&yU5pQ')
+            ->set('password_confirmation', 'Jh7%rW3!dF9&yU5pQ')
             ->call('updatePassword');
 
         $response->assertHasErrors(['current_password']);

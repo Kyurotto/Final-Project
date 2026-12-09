@@ -52,8 +52,8 @@ class EthicsGuardFoundationTest extends TestCase
         $response = $this->post('/register', [
             'name' => 'Maria Clara',
             'email' => 'maria@example.com',
-            'password' => 'Password123!@#',
-            'password_confirmation' => 'Password123!@#',
+            'password' => 'Yt6!eR4@uK8#sP2xN',
+            'password_confirmation' => 'Yt6!eR4@uK8#sP2xN',
         ]);
 
         $response->assertRedirect();
